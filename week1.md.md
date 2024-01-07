@@ -77,3 +77,8 @@ Edit inbound rules
 勾選要關閉的虛擬機 -> Instance state -> Terminate instance
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/0e2528d9-a43e-40a0-ac49-c1f5ff8ee73a)
+
+刪除完成
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/43bbeb0d-1e19-44e6-92a9-7a79636032a7)
+
