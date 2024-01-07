@@ -4,3 +4,17 @@
 
 EC2 -> Instances -> Launch instances
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/9347f172-dfac-48e5-b953-bd7e670eb25f)
+
+設置
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/51e01769-2109-40b4-9704-92922cdc97b8)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/02d2bb44-1899-4086-a030-96a716f8fff1)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/e0551313-82bd-48d6-bc9e-96ea96955584)
+
+創建key pair(創建的檔案請妥善保存)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/4882c830-08b2-4006-a5c2-a0ec47707faa)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/f1b06078-d6a8-4a81-a3ee-ffb48926a96c)
+
+Network settings
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/3a142ee8-db94-42f5-8041-5500e0ac9073)
+
+
