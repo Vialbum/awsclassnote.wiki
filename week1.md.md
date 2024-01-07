@@ -16,5 +16,8 @@ EC2 -> Instances -> Launch instances
 
 Network settings
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/3a142ee8-db94-42f5-8041-5500e0ac9073)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/69267c08-fdbe-4a13-bbdf-6c31129f61df)
+創建
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/83ad7d68-cfbf-4fcf-8a17-f37774a3ad0a)
 
 
