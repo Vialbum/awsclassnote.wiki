@@ -81,3 +81,20 @@ Total Estimated Charge
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/c74a4c4f-aa41-4e88-acca-a1a8231a1ebf)
 
+# Security Groups
+
+EC2 -> Network & Security -> Security Groups -> Create security group
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/44504264-151c-4db6-bf02-e3cc3847e37c)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/2d5765a8-0aa6-462d-88f9-a21cb79a9f3e)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/c96c7e16-2829-42ad-8961-d842d5b6bd64)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/6cdc4a7c-19e3-4e9b-801a-a92e2cf08085)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/8a4691a1-acd5-4c38-9ccc-b3586bd51dbc)
+
+# EC2
+
+創建虛擬機，步驟同[第一週](https://github.com/Vialbum/awsclassnote/wiki/week1.md)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/5a2828a2-2b01-425b-957c-ed7f405249ef)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/52e847a3-7463-4620-bbf6-073f26a3eafa)
+
