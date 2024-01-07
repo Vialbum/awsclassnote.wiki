@@ -36,7 +36,7 @@ AWS內部收集了很多攻擊者的網站，透過WAF攔截。
 
 現在雖然做了一個cloudefront的網站，但完全沒做保護的，這時候要讓他受到保護，先去 AWS > WAF 裡。
 
-創立一個rule，讓自己的IP連結不上那個網站，去myip查詢自己的IP。
+創立一個rule，讓自己的IP連結不上那個網站，去[MYIP](https://www.whatismyip.com.tw/tw/)查詢自己的IP。
 
 將自己的IP假設為惡意的IP位置，將他block掉，無法存取我們的網頁。
 
@@ -128,4 +128,52 @@ done
 ## DynamoDB(非關係型資料庫)
 
 在裡面執行操作的時候，他只有table，沒有表格。
+
+![](https://cdn.discordapp.com/attachments/1171363645259784222/1193553405113794690/image.png?ex=65ad223a&is=659aad3a&hm=ebbf14163301c633bc88c6cbda83615d8cb6652db2bee2cfc5df1631b864b575&)
+
+只需要建立上面的東西，其餘的東西都不用動，直接建立。
+
+接著選擇你剛剛創建的table -> actions -> Explore items -> create item
+
+![](https://cdn.discordapp.com/attachments/1171363645259784222/1193553594763448370/image.png?ex=65ad2268&is=659aad68&hm=4c34af79a060025d66652d256d587233c4da1ed9a6310d0321afcad75db491c9&)
+
+![](https://cdn.discordapp.com/attachments/1171363645259784222/1193553748736348360/image.png?ex=65ad228c&is=659aad8c&hm=3de45df1416671db1df5198f642b97603ecf93b49c076a5313c9034325ac18a9&)
+
+![](https://cdn.discordapp.com/attachments/1171363645259784222/1193553867976233031/image.png?ex=65ad22a9&is=659aada9&hm=fc0ff308fb5f2a238d41cc1fc4ff8deaa040fdd476325d7aef62fc9f2207413b&)
+
+![](https://cdn.discordapp.com/attachments/1171363645259784222/1193554056552140891/image.png?ex=65ad22d6&is=659aadd6&hm=985fd4b4ada17bcd06c5d7bba2a6477c236d8768e6963659d6143a4eb2ae435d&)
+
+接著我們去把之前IAM內容的使用者(有超級使用者權限)，我們要用CLI在虛擬機內部執行操作，指令如下。
+
+```
+import boto3
+import os
+os.environ['AWS_DEFAULT_REGION'] = 'us-east-1'
+
+
+
+_TableName_ = "addrbook"
+
+client = boto3.client('dynamodb')
+
+DB = boto3.resource('dynamodb')
+table = DB.Table(_TableName_)
+
+response = table.get_item(
+    Key={
+        'name': "mary"
+    }
+)
+response["Item"]
+
+print(response['Item'])
+```
+
+![](https://cdn.discordapp.com/attachments/1171363645259784222/1193554218003484672/image.png?ex=65ad22fc&is=659aadfc&hm=fc8baac79af95fc4277c2ec6f738655417727fd7df84a03dd3bfd92ef0d293a5&)
+
+
+
+
+
+
 
