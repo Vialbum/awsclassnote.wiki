@@ -6,7 +6,7 @@
 | [第一週](week1.md) | 9月12日 | EC2虛擬機創建 |
 | [第二週](week2.md) | 9月19日  | SNS、CloudWatch、ssh本地連線操控 |
 | [第三週](week3.md) | 9月26日 | VPC、Subnet、IGW |
-| [第四週](week4.md) | 10月3日 |  |
+| [第四週](week4.md) | 10月3日 | Private for mysql、NAT Gateway |
 | 第五週 | 10月10日 | 國慶日放假 |
 | [第六週](week6.md) | 10月17日 |  |
 | [第七週](week7.md) | 10月24日 |  |
