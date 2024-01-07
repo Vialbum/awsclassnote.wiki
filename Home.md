@@ -21,3 +21,6 @@
 | [第十六週](week16.md) | 12月26日 |  |
 | [第十七週](week17.md) | 1月2日 |  |
 | 第十八週 | 1月9日 |   |
+
+# 上課錄影
+* [播放清單](https://youtube.com/playlist?list=PLBVm7xX7u7m6LWtMTuYHlJszRhyiYegCN&si=1Xcrkaun5cynpW_p)
