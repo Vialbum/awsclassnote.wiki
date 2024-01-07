@@ -123,4 +123,9 @@ done
 
 ![](https://cdn.discordapp.com/attachments/1171363645259784222/1193552775401984000/image.png?ex=65ad21a4&is=659aaca4&hm=6f7007c18874df593732076579071b305c7ba27f499f7908d8758d837ff21c8c&)
 
+![](https://cdn.discordapp.com/attachments/1171363645259784222/1193553081703604254/image.png?ex=65ad21ed&is=659aaced&hm=7a025d4fa88b72050246ca9e02a68b19958916e612d45454b80677d00e11a49f&)
+
+## DynamoDB(非關係型資料庫)
+
+在裡面執行操作的時候，他只有table，沒有表格。
 
