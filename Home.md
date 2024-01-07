@@ -19,7 +19,7 @@
 | [第十四週](week14.md) | 12月12日 | route 53、HTTPS、Cloudfront、Certificate Manager |
 | [第十五週](week15.md) | 12月19日  | CloudFront、dynamodb |
 | [第十六週](week16.md) | 12月26日 | Lambda、Terraform |
-| [第十七週](week17.md) | 1月2日 | terraform |
+| [第十七週](week17.md) | 1月2日 | Terraform |
 | 第十八週 | 1月9日 |   |
 
 # 上課錄影
