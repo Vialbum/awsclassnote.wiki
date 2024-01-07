@@ -22,5 +22,9 @@
 | [第十七週](week17.md) | 1月2日 | Terraform |
 | 第十八週 | 1月9日 |   |
 
+# 參考資料
+
+* [同學的筆記](https://github.com/patrick901218/Notes/wiki/NQU-AWS-Note)
+
 # 上課錄影
 * [播放清單](https://youtube.com/playlist?list=PLBVm7xX7u7m6LWtMTuYHlJszRhyiYegCN&si=1Xcrkaun5cynpW_p)
