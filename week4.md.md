@@ -97,13 +97,69 @@ sudo dnf install mariadb105-server
 sudo systemctl start mariadb
 ```
 
-開機時主動開啟Db
 ```
-sudo systemctl enable mariadb
+sudo systemctl enable mariadb  (開機時主動開啟Db)
 ```
 
 ```
 sudo systemctl status mariadb
 ```
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/d956ab2c-6e59-4f01-aa9d-f86346f5e682)
+
+```
+sudo mysql_secure_installation (DB安全設置)
+```
+root > enter
+socket > n
+change root pw > Y > 123456 > 123456
+anonymous user > Y
+Disallow root login remotely > n
+database and access to it > Y
+Reload privilege tables now? > Y
+
+登入root 帳號 ： mysql -u root -p 密碼為自己設定的，此處為123456
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/3febdafe-84d8-46fc-8557-579bc9770896)
+
+創建db使用者
+
+```
+CREATE USER user@'%' IDENTIFIED BY 'user';
+```
+
+給予權限
+
+```
+GRANT ALL PRIVILEGES ON * . * TO 'user'@'%';
+```
+
+更新權限
+```
+FLUSH PRIVILEGES;
+```
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/ac85b887-391c-4ca4-8c6f-11e1cefdf184)
+
+## 測試db user
+
+回到www-testvpc-public虛擬機上
+
+下載maria db客戶端
+
+```
+sudo yum install mariadb105
+```
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/2b2dcacf-9619-42a6-8d4d-7dd07b54eb29)
+
+測試登入，IP為private那台，密碼為user
+
+```
+mysql -u user -p -h 192.168.1.210
+```
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/e7c61d15-31d0-4724-b5fe-a334a55ae505)
+
 
 
