@@ -64,7 +64,16 @@ Edit inbound rules
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/fc1d33fc-28e7-442e-b2f9-ea53c4ec856b)
 
-新增rules規則如下
+新增rules規則如下(Anywhere-IPv4)
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/e3a0b1c9-8461-4642-8594-0735f435b39c)
 
+測試連線
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/f80ed0cd-9091-45a0-bbfa-b929fb6685bf)
+
+# 終止虛擬機
+
+勾選要關閉的虛擬機 -> Instance state -> Terminate instance
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/0e2528d9-a43e-40a0-ac49-c1f5ff8ee73a)
