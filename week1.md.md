@@ -23,10 +23,28 @@ Network settings
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/69267c08-fdbe-4a13-bbdf-6c31129f61df)
 
 創建
+
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/83ad7d68-cfbf-4fcf-8a17-f37774a3ad0a)
 
 running創建完成
+
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/b61ffe8e-62b9-476b-9005-62c42a968303)
 
+## 連線測試
 
+打勾選取 -> Instance ID(i-081ed29ff48681a82)
 
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/27950880-ac20-463e-8857-9ab31c8927d3)
+
+選取右上Connect
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/e6414df8-7b01-4248-b9c3-3c14e5cda37e)
+
+直接Connect
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/ad2e2135-97ac-46dc-809b-cd1bf98915ef)
+
+輸入ifconfig，確認虛擬機，ip相同，成功進入虛擬機
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/9ba8dfb8-9ac0-4ffb-9b3c-4cca322a49fe)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/ded9ac13-985e-497b-b009-f0dbbd6d61e3)
