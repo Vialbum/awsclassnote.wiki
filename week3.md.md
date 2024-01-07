@@ -27,3 +27,32 @@ VPC -> Subnets -> Create subnet
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/187f076d-2b9e-4381-86db-c588158027ab)
 
+由於創建時預設皆為private，若要對外還需要通過IGW，創建IGW，使我們的vpctest-public能向外連結。
+
+## 創建Internet Gateway(IGW)
+
+VPC -> Internet gateways -> Create internet gateway
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/14237c2d-ed54-4ac7-96e6-d1ba4f484216)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/5b501f7e-3747-429d-9def-9e3fcd21f1c9)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/e4d01519-9bdf-4a67-992c-7461acf4c80e)
+
+進行連結
+
+綠框右側Attach to a VPC
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/8c628f89-4b2f-415c-aeb0-66f2388930e8)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/42e7168e-a078-4890-a7c4-ff103ac112e7)
+
+完成
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/f138bbeb-0ede-4dc3-b663-59b950514436)
+
+
+
+
+
+
