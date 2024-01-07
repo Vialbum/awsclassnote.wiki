@@ -12,7 +12,7 @@
 | [第七週](week7.md) | 10月24日 | ASG(Auto Scaling Group) |
 | [第八週](week8.md) | 10月31日 | Target Group |
 | 第九週 | 11月7日 | 期中實作練習 |
-| [第十週](week10.md) | 11月14日 |  |
+| [第十週](week10.md) | 11月14日 | RDS、EBS、EIP |
 | [第十一週](week11.md) | 11月21日 |  |
 | [第十二週](week12.md) | 11月28日 |   |
 | [第十三週](week13.md) | 12月5日 |   |
