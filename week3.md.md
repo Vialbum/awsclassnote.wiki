@@ -25,3 +25,5 @@ VPC -> Subnets -> Create subnet
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/672ec090-5c32-4159-8dae-379c7414c9b6)
 
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/187f076d-2b9e-4381-86db-c588158027ab)
+
