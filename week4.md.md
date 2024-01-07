@@ -111,11 +111,17 @@ sudo systemctl status mariadb
 sudo mysql_secure_installation (DB安全設置)
 ```
 root > enter
+
 socket > n
+
 change root pw > Y > 123456 > 123456
+
 anonymous user > Y
+
 Disallow root login remotely > n
+
 database and access to it > Y
+
 Reload privilege tables now? > Y
 
 登入root 帳號 ： mysql -u root -p 密碼為自己設定的，此處為123456
