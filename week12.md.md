@@ -77,6 +77,6 @@ bucket裡面有東西就不能刪除，因此我們可以先將他empty bucket�
 
 接著我們開啟source -> management -> Replication rules
 
-
+![](https://cdn.discordapp.com/attachments/1171363645259784222/1193540917227946025/image.png?ex=65ad1699&is=659aa199&hm=695c6ec20e4e6bbe43152f51c4b1ed1a9d1de9f2ad787ff261f44674610be4df&)
 
 
