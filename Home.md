@@ -8,7 +8,7 @@
 | [第三週](week3.md) | 9月26日 | VPC、Subnet、IGW |
 | [第四週](week4.md) | 10月3日 | Private for mysql、NAT Gateway |
 | 第五週 | 10月10日 | 國慶日放假 |
-| [第六週](week6.md) | 10月17日 |  |
+| [第六週](week6.md) | 10月17日 | 網頁伺服器、鏡像IMAGE |
 | [第七週](week7.md) | 10月24日 |  |
 | [第八週](week8.md) | 10月31日 |  |
 | 第九週 | 11月7日 | 期中實作練習 |
