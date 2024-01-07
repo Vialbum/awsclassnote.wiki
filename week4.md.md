@@ -19,3 +19,91 @@
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/c159e473-f828-431f-8d68-8692536b377a)
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/95d5eaa8-01d2-4438-8bad-733812d27237)
+
+便有兩台虛擬機(上週那台改名為www-testvpc-public)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/956d259f-a63a-4308-b151-60f9d5c7ed22)
+
+開啟本地端虛擬機，將自己的keypair上傳至www-testvpc-public
+
+```
+scp -i ./newkey.pem newkey.pem ec2-user@107.23.145.192:/home/ec2-user
+```
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/16364ff5-407d-49a9-b6ea-ec253af4eba7)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/6d8cd9ce-9a07-4b8c-8509-0085d7e03083)
+
+然後使用相同方式，便可連結至db-testvpc-private
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/beda9d2f-362a-4502-91cc-b4e9b8cc3dd9)
+
+## NAT Gateway
+
+使內網能向外取得資料，但外網進不來
+
+VPC -> NAT Gateway -> Create NAT gateway
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/2785fc4c-3e06-40c0-9502-d6db8d61d250)
+
+記得點選Allocate Elastic IP(會花錢)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/85df8c50-2c8d-43e2-8775-b840aadb7b52)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/6b9b1788-0431-43f9-82e5-8282105dc0c6)
+
+接著設置路由表
+
+VPC -> Route tables -> Create route table
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/e4632fe2-5531-4a96-8626-c30d767bfea4)
+
+編輯VPC -> Route tables -> rtb-02c5c0ab9cc193d0f
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/541b21ec-cc95-4468-9770-c2e1e7f66402)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/6d0d4d94-4bff-48d3-b91a-69b2e3422c43)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/57a030ca-c04e-44f4-818a-10967f3eaa69)
+
+路由設置完畢，連結subnet (Subnet associations)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/e72cf60d-e2b2-4794-980d-14e2fa94063c)
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/f102ecfe-b279-487f-8fed-7bf48bd12575)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/20072428-e390-40c7-bda8-0ef33cc2f256)
+
+連結完成
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/b9093a58-297f-4398-ab03-b95875b33606)
+
+## 測試
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/fe0b0c8f-812a-4552-9f72-c2019d07d473)
+
+## 刪除路由表與NAT GW
+
+刪除時若無法刪除，可能為依賴關係尚未解除，解除關係後即可正常刪除
+
+## 安裝DB
+
+內網的主機上安裝db，注意IP是否為內網主機
+
+```
+sudo dnf install mariadb105-server
+```
+
+```
+sudo systemctl start mariadb
+```
+
+開機時主動開啟Db
+```
+sudo systemctl enable mariadb
+```
+
+```
+sudo systemctl status mariadb
+```
+
+
