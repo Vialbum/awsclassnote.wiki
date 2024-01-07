@@ -43,7 +43,7 @@ Publish message
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/fdd09860-2d8a-4879-b3ac-96c71d8b22d2)
 
-# 帳單監控
+# 帳單監控 CloudWatch 
 
 CloudWatch -> Alarms -> Create alarm
 
