@@ -125,3 +125,15 @@ echo “Hello World from $(hostname -f)” > /var/www/html/index.html
 將網站預設https改成http
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/021f5193-19b2-4509-bf13-e56b23134015)
+
+運用[第二週](https://github.com/Vialbum/awsclassnote/wiki/week2.md)的方式連結虛擬機
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/f2716562-8752-460d-a585-2913d29d9dc7)
+
+此時便可在/var/www/html資料夾新增及修改，但此處我們不是超級使用者，因此需要將指令視為字串執行
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/4afd8768-c82d-442b-a6a9-4f43e1f26978)
+
+結果
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/dfffeaea-6029-4cf1-a77e-93fdf2100f15)
