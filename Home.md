@@ -20,11 +20,12 @@
 | [第十五週](week15.md) | 12月19日  | CloudFront、dynamodb |
 | [第十六週](week16.md) | 12月26日 | Lambda、Terraform |
 | [第十七週](week17.md) | 1月2日 | Terraform |
-| 第十八週 | 1月9日 |   |
+| 第十八週 | 1月9日 | 報告 |
 
 # 參考資料
 
 * [同學的筆記](https://github.com/patrick901218/Notes/wiki/NQU-AWS-Note)
+* [期中實作參考](https://hackmd.io/@bz8cHTvNQ4yV_mvD_b8hCw/HJ2smPCfT)
 
 # 上課錄影
 * [播放清單](https://youtube.com/playlist?list=PLBVm7xX7u7m6LWtMTuYHlJszRhyiYegCN&si=1Xcrkaun5cynpW_p)
