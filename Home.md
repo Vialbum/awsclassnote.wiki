@@ -16,7 +16,7 @@
 | [第十一週](week11.md) | 11月21日 | EBS、EFS、IAM |
 | [第十二週](week12.md) | 11月28日 | Buckets、IAM |
 | [第十三週](week13.md) | 12月5日 | AWS CLI、DNS申請網域、rouge 53、CORS |
-| [第十四週](week14.md) | 12月12日 |  |
+| [第十四週](week14.md) | 12月12日 | route 53、HTTPS、Cloudfront、Certificate Manager |
 | [第十五週](week15.md) | 12月19日  |  |
 | [第十六週](week16.md) | 12月26日 |  |
 | 第十七週 | 1月2日 |  |
