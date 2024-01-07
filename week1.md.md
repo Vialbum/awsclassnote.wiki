@@ -48,3 +48,23 @@ running創建完成
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/9ba8dfb8-9ac0-4ffb-9b3c-4cca322a49fe)
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/ded9ac13-985e-497b-b009-f0dbbd6d61e3)
+
+
+## ICMP連線
+
+選取虛擬機
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/2c62e570-085b-40e8-8bf6-72d1ff21c8b0)
+
+Security -> Security groups -> sg-08f52eb7cab1de483 (sg_ssh_http)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/cda28a92-090e-4a26-b0c7-597e12e4cec7)
+
+Edit inbound rules
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/fc1d33fc-28e7-442e-b2f9-ea53c4ec856b)
+
+新增rules規則如下
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/e3a0b1c9-8461-4642-8594-0735f435b39c)
+
