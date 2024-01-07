@@ -43,5 +43,41 @@ Publish message
 
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/fdd09860-2d8a-4879-b3ac-96c71d8b22d2)
 
+# 帳單監控
 
+CloudWatch -> Alarms -> Create alarm
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/e56d0f6d-427f-4554-9781-fec7ddd46a36)
+
+Select metric -> Billing (如果沒找到Billing，要去帳單處開啟)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/64448fd8-b906-4757-9486-530e42a01af6)
+
+Total Estimated Charge
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/4ea2d9c2-7c26-4914-b506-c6e301bfb288)
+
+勾選 -> Select metric
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/0dd91713-af35-47e5-92f9-5f6cab3cff21)
+
+配置，時間隨個人喜好，然後Next
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/7893a029-7d7d-4bcd-a932-914882d2b367)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/5085f281-976c-4a17-9a31-244cfa512df5)
+
+將提醒傳送至自己的Email，然後Next
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/6b5a4648-4620-4cfa-b60a-8802b89ab135)
+
+通訊信件設置
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/5b8e4cc2-9a49-4af7-9f27-4f3da9bc6934)
+
+確認無誤就Create alarm
+
+完成
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/c74a4c4f-aa41-4e88-acca-a1a8231a1ebf)
 
