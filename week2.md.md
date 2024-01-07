@@ -98,3 +98,50 @@ EC2 -> Network & Security -> Security Groups -> Create security group
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/5a2828a2-2b01-425b-957c-ed7f405249ef)
 ![image](https://github.com/Vialbum/awsclassnote/assets/81508614/52e847a3-7463-4620-bbf6-073f26a3eafa)
 
+連線測試
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/3fb1545c-e401-404d-a345-122eccdb352b)
+
+# ssh連線操控
+
+開啟Linux將key傳送進去
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/720481ea-e57e-4dcf-86f2-5122ea6bc3c7)
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/8d12afc7-f8dc-4a44-b353-81f8c7bce411)
+
+修改權限
+
+```
+chmod 400 newkey.pem
+```
+
+連線(IP輸入自己的)
+```
+ssh -i newkey.pem ec2-user@3.236.92.80
+```
+
+若成功，如下
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/18dc5bb7-3ce0-4a6c-85a3-6660b01825bf)
+
+## 上傳檔案
+
+本地端
+
+```
+echo "test" > test.txt
+scp -i newkey.pem test.txt ec2-user@3.236.92.80:/tmp
+```
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/608bc8d3-4aad-4741-a53e-ae0a6c5c7ca5)
+
+
+aws主機上 
+
+```
+cat /tmp/test.txt
+```
+
+![image](https://github.com/Vialbum/awsclassnote/assets/81508614/4016c664-f766-4a2d-be08-bab466c6d4cd)
+
